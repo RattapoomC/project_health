@@ -1,0 +1,267 @@
+/* reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* background */
+body {
+    font-family: 'Kanit', sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #171b1b 0%,
+        #050606 45%,
+        #0f1111 100%
+    );
+    color: #e8f5f2;
+    padding: 60px;
+    line-height: 1.8;
+}
+
+/* container */
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(255,255,255,0.04);
+    padding: 25px;
+    margin-top: 10px;
+    border-radius: 16px;
+
+    /* 🔥 เพิ่มความฟุ้ง */
+    box-shadow: 
+        0 0 40px rgba(0, 255, 180, 0.08),
+        0 0 70px rgba(0, 255, 180, 0.06),
+        0 0 90px rgba(0, 255, 180, 0.04);
+}
+
+/* title */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #8fffe0;
+    text-shadow: 0 0 12px rgba(0, 255, 180, 0.4);
+}
+
+#title {
+    cursor: pointer;
+    transition: 0.25s;
+    font-size: 34px;      /* 🔥 ใหญ่ขึ้น */
+    margin-bottom: 10px;  /* 🔥 เดิม 20 → ลด */
+    line-height: 1.2;
+}
+
+#title:hover {
+    color: #00ffb7;
+    text-shadow: 0 0 18px rgba(0, 255, 180, 0.7);
+    transform: scale(1.03);
+}
+#title:active {
+    transform: scale(0.95);
+    opacity: 0.7;
+}
+/* input group */
+label {
+    font-size: 13px;
+    color: rgba(200, 255, 240, 0.7);
+    letter-spacing: 0.5px;
+}
+
+/* inputs */
+input,
+textarea {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(59, 180, 134, 0.4);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    width: 100%;
+    margin-top: 5px;
+    transition: 0.25s;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: none;
+}
+
+/* focus */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00ffb7;
+    box-shadow: 0 0 10px rgba(0, 255, 180, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* button */
+button {
+    margin-top: 20px;
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #0f3d36,
+        #1f6f5f
+    );
+    color: #eafff9;
+    box-shadow: 0 6px 15px rgba(0, 255, 180, 0.15);
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(
+        135deg,
+        #1f6f5f,
+        #00ffb7
+    );
+    box-shadow: 0 10px 25px rgba(0, 255, 180, 0.3);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* 🔥 record card (แก้ใหม่) */
+.record {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,255,180,0.1);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* 🔥 layout หลัก */
+.record-main {
+    display: flex;
+    align-items: center;
+        justify-content: space-between;
+}
+
+.record-text {
+    transition: 0.2s;
+}
+
+.record:hover .record-text {
+    letter-spacing: 0.5px;
+}
+
+/* 🔥 ดันข้อความไปซ้าย */
+.record-text b {
+    font-weight: 600;
+    color: #00ffb7;
+}
+
+/* 🔥 ปุ่มไปขวา */
+.actions {
+    display: flex;
+    gap: 6px;
+}
+
+/* delete button */
+.delete-btn {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 20px;
+    border: none;
+    background: #1a1c1c;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.delete-btn:hover {
+    box-shadow: 0 14px 30px rgba(0, 255, 180, 0.45);
+    transform: none;
+}
+
+/* toggle button */
+.toggle-btn {
+    width: auto;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 50%;
+    background: #1a1c1c;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.1);
+     transition: 0.25s;
+}
+
+.toggle-btn:hover,
+.delete-btn:hover {
+    background: #00ffb7;
+    color: #00211a;
+}
+
+/* detail */
+.record-detail {
+    font-size: 13px;
+    color: rgba(220,255,245,0.6);
+}
+
+/* row layout */
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+/* column */
+.col {
+    flex: 1;
+}
+
+/* chart */
+canvas {
+    margin-top: 30px;
+}
+
+#records-wrapper {
+    max-height: 150px;   /* 🔥 ปรับได้ เช่น 2-3 record */
+    overflow-y: auto;
+    margin-top: 10px;
+    padding-right: 5px;
+}
+
+/* ทำ scrollbar เท่ขึ้นนิด */
+#records-wrapper::-webkit-scrollbar {
+    width: 6px;
+}
+
+#records-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(0, 255, 180, 0.4);
+    border-radius: 10px;
+}
+
+#records-wrapper {
+    scroll-behavior: smooth;
+}
+
+.record:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 180, 0.3);
+}
+
+.record:last-child {
+    border: 1px solid #00ffb7;
+    box-shadow: 0 0 15px rgba(0, 255, 180, 0.5);
+}
+
+@keyframes pop {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.record {
+    animation: pop 0.3s ease;
+}

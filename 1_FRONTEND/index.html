@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container" id="formBox">
+
+    <h2 id="title" onclick="goHome()">Health Tracker</h2>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <div class="row">
+    <div class="col">
+        <label>Weight (kg)</label>
+        <input type="number" id="weight">
+    </div>
+
+    <div class="col">
+        <label>Calories</label>
+        <input type="number" id="calories">
+    </div>
+</div>
+
+    <label>Exercise</label>
+    <input type="text" id="exercise">
+
+    <label>Note</label>
+    <textarea id="note"></textarea>
+
+    <button type="button" onclick="addRecord()">Add</button>
+
+    <hr>
+
+    <button onclick="toggleGoal()">+ Set Goal</button>
+
+<div id="goalBox" style="display:none;">
+    <label>Target Weight</label>
+    <input type="number" id="goalWeight">
+
+    <label>Target Date</label>
+    <input type="date" id="goalDate">
+
+    <button onclick="saveGoal()">Save Goal</button>
+</div>
+
+<div id="goalBox" style="display:none;">
+    <label>Target Weight</label>
+    <input type="number" id="goalWeight">
+
+    <label>Target Date</label>
+    <input type="date" id="goalDate">
+</div>
+
+    <h3>Records</h3>
+
+<div id="records-wrapper">
+    <div id="records"></div>
+</div>
+
+    <canvas id="myChart"></canvas>
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
